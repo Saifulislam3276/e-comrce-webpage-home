@@ -1,0 +1,178 @@
+@media (max-width: 768px) {
+
+    /*=========== nav start===========*/
+    nav {
+        padding: 10px;
+    }
+
+    nav .menu {
+        display: none;
+    }
+
+    nav .mobile-menu {
+        display: block;
+        font-size: 35px;
+        cursor: pointer;
+        padding-right: 25px;
+    }
+
+    nav .svg {
+        display: none;
+    }
+
+    nav .logo {
+        padding-left: 15px;
+    }
+
+    /*============hero================*/
+    #hero .shop {
+        min-height: 240px;
+        /* Reduced banner height for mobile */
+    }
+
+    #hero .shop h4 {
+        font-size: 32px;
+        /* Smaller main heading for mobile */
+    }
+
+    #hero .filter,
+    #hero .show {
+        text-align: center;
+    }
+
+    #hero .show h3,
+    #hero .show h5 {
+        padding: 8px 15px;
+        /* Compact padding inside badges on mobile */
+    }
+
+    #product .var {
+        width: 100%;
+        gap: 10px;
+        padding: 0px 50px;
+    }
+    #product .container {
+        margin-top: 20px;
+    }
+
+    #product .style {
+        width: calc(100% - 15px);
+        margin-bottom: 15px;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+
+    #product .style h3 {
+        font-size: 15px;
+        line-height: 110%;
+        color: #3a3a3a;
+        padding: 8px 0px 5px 8px;
+
+    }
+
+    #product .style p {
+        font-size: 13px;
+        line-height: 110%;
+        padding: 0px 0px 8px 8px;
+    }
+
+    #product .style h4 {
+        font-size: 12px;
+        line-height: 110%;
+        padding-left: 10px;
+        padding-bottom: 20px;
+    }
+
+    #product .style span {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 10px;
+        line-height: 150%;
+        margin-left: 5px;
+    }
+
+    #product .style h6 {
+        font-size: 11px;
+        right: 20px;
+        top: 30px;
+        width: 35px;
+        height: 35px;
+    }
+
+      #end .furniro{
+    width: 100%;
+  }
+
+  #end .furniro h2{
+    font-size: 19px;
+    padding: 20px 0px 20px 30px;
+  }
+
+  #end .furniro p{
+    font-size: 12px;
+    padding-left:30px ;
+    margin-top: 10px;
+  }
+
+  
+#end .links{
+    width: 100%;
+    padding-left: 30px;
+  }
+
+  #end .links h2{
+    font-size: 12px;
+    padding-top:10px ;
+  }
+
+  #end .links h3{
+    font-size: 12px;
+    padding: 0px 0px 0px ;
+  }
+
+  
+#end .help{
+    width: 100%;
+    padding-left: 30px;
+  }
+
+  
+#end .help h2{
+    font-size: 12px;
+    padding-top:10px ;
+  }
+
+  #end .help h3{
+    font-size: 16px;
+    padding: 0px 0px 0px ;
+  }
+
+  
+#end .email h3{
+    font-size: 12px;
+    padding: 0px 0px 0px 30px ;
+  }
+
+  #end .email .for{
+    font-size: 12px;
+    margin-top: 10px;
+    margin-left: 30px;
+  }
+
+#end .email .span{
+    padding-left: 4px;
+  }
+#end .hr{
+   font-size: 12px;
+   margin: 15px 0px 10px 50px;
+  }
+
+}
+
+
+
+
+}
+
+/*============hero end===========*/
